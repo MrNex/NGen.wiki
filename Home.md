@@ -8,7 +8,7 @@ The NGen was created with one thing in mind- having no limitations. It was devel
 
 A few adventures I, MrNex, have taken with this software include:
 
-- I decided it would be cool if the Y axis of an objects local coordinate system were to slowly rotate around the X axis, skewing the object until it's model had fallen flat. That was pretty cool.
+- I decided it would be cool if the Y axis of an objects local coordinate system were to slowly rotate around the X axis, skewing the object until it's model had fallen flat. That was pretty weird.
 
 - I thought it neat to take a pointer to the row of the Camera's transformation matrix which signifies the looking direction of the camera, and sent it to the physics manager as a global acceleration vector (With a magnitude of 9.81). That was fun!
 
