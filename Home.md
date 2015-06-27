@@ -8,13 +8,13 @@ The NGen was created with one thing in mind- having no limitations. It was devel
 
 A few adventures I, MrNex, have taken with this software include:
 
-- I decided it would be cool if the Y axis of an objects local coordinate system were to slowly rotate around the X axis, skewing the object until it's model had fallen flat. That was pretty weird.
+- I decided it would be cool if the Y axis of an objects local coordinate system were to slowly rotate around the X axis, skewing the object until it's model had fallen flat. [That was pretty weird](https://github.com/MrNex/NGen/blob/master/State/RotateCoordinateAxis.c).
 
-- I thought it neat to take a pointer to the row of the Camera's transformation matrix which signifies the looking direction of the camera, and sent it to the physics manager as a global acceleration vector (With a magnitude of 9.81). That was fun!
+- I thought it neat to take a pointer to the row of the Camera's transformation matrix which signifies the looking direction of the camera, and sent it to the physics manager as a global acceleration vector (With a magnitude of 9.81). [That was fun](https://github.com/MrNex/NGen/blob/master/State/FirstPersonCamera.c)!
 
-- I dared to take the rotation matrix of the camera & sent it to the fragment shader to transform the texture sample of the ground, and it was *fucking awesome*.
+- I dared to take the rotation matrix of the camera & sent it to the fragment shader to transform the texture sample of the ground, and [it was *fucking awesome*](https://github.com/MrNex/NGen/blob/master/State/ColorCopy.c).
 
-- I manipulated the perspective matrix to make things get BIGGER as they got further away, and it turns out that was not such a good idea..
+- I manipulated the perspective matrix to make things get BIGGER as they got further away, and it turns out [that was not such a good idea](https://github.com/MrNex/NGen/blob/master/Render/Camera.c)..
 
 # Components
 
