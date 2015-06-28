@@ -1,9 +1,11 @@
 # Dependencies
 Before installing and running the NGen you should make sure you have the following dependencies installed:
 
-  [OpenGL](https://www.opengl.org/)
-  [Freeglut](http://freeglut.sourceforge.net/)
-  [GLEW](http://glew.sourceforge.net/)
+    [OpenGL](https://www.opengl.org/)
+
+    [Freeglut](http://freeglut.sourceforge.net/)
+
+    [GLEW](http://glew.sourceforge.net/)
 
 Also, the NGen is compiled using [gcc](https://gcc.gnu.org/) & [make](https://www.gnu.org/software/make/), so you are going to want to have those installed as well! When dealing with Windows, I suggest using [MinGW](http://sourceforge.net/projects/mingw/). Anybody using MinGW, do note that MinGW does in fact come with OpenGL installed. 
 
