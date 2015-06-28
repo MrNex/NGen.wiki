@@ -1,6 +1,6 @@
 # Welcome to the NGen!
 
-NGen is a next generation free & open source game engine licensed under the [QPL](http://opensource.org/licenses/QPL-1.0) written by [MrNex](https://github.com/MrNex). The NGen has both Windows & Linux support and a myriad of simple systems creating complex features giving massive flexibility to create any simulation you could imagine.
+NGen is a next generation free & open source game engine licensed under the [QPL](http://opensource.org/licenses/QPL-1.0) written by [MrNex](https://github.com/MrNex). The NGen has both Windows & Linux support and a myriad of simple systems creating complex features giving massive flexibility to create any simulation you could imagine. The NGen is component based with an extremely flexible and adaptable design.
 
 # The Mission
 
@@ -15,6 +15,18 @@ A few adventures I, MrNex, have taken with this software include:
 - I dared to take the rotation matrix of the camera & sent it to the fragment shader to transform the texture sample of the ground, and [it was *fucking awesome*](https://github.com/MrNex/NGen/blob/master/State/ColorCopy.c).
 
 - I manipulated the perspective matrix to make things get BIGGER as they got further away, and it turns out [that was not such a good idea](https://github.com/MrNex/NGen/blob/master/Render/Camera.c)..
+
+# Common Functions
+
+There are a few common functions which you will find reoccuring throughout the engine. We will call these the **common 3**. These **common 3** functions are **Allocate**, **Initialize**, and **Free**. Although pretty self explanatory, let us go over them here & take the time to discuss the finer points of such common functions:
+
+- **Allocate** is the malloc of the engine. 
+  - It will always take no parameters & it will always return a pointer to the structure you are allocating. 
+  - All members of the struct will be garbage values upon allocation! **Allocate** does not initialize any members!
+  - Everything which is allocated (and not initialized) must be manually freed using C's free function in stdlib.h!
+  - It is dangerous to use a structures **Free** function unless the structure has been both **Allocated** and **Initialized**.
+
+- **Initialize** is the constructor of the engine.
 
 # Components
 
