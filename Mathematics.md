@@ -22,3 +22,4 @@ The definition of a Matrix is as such:
 	      float* components;
       }Matrix;
 
+Both structures are very similar. They are both some array of numbers with a large number of useful functions you can execute on them. The difference is, a matrix requires a bit more metadata, as on an abstract level the matrix is divided into rows and columns, rather than being simply a collection of linearly independent values as the vector is.
