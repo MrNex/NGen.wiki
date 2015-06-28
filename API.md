@@ -14,7 +14,7 @@ There are a few common functions which you will find reoccuring throughout the e
 
 The NGen is divided into various sections:
 
-- Mathematics
+- [Mathematics](https://github.com/MrNex/NGen/wiki/Mathematics)
 
 - Data Structures
 
