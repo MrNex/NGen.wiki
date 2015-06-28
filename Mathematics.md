@@ -1,7 +1,7 @@
-If there is *one single thing* any NGen Developer is going to need to know, it is how to interface with the mathematics library used in NGen. There are two main components of this library, Vector and Matrix. Both are used for a myriad of things, the applications of these structures are endless. And they both share a common layout.
+If there is *one single thing* any NGen Developer is going to need to know, it is how to interface with the mathematics library used in NGen. There are two main components of this library, [Vector](https://github.com/MrNex/NGen/wiki/Vector) and [Matrix](https://github.com/MrNex/NGen/wiki/Matrix). Both are used for a myriad of things, the applications of these structures are endless. And they both share a common layout.
 
 ## The Structure
-The definition of a vector is as such:
+The definition of a [Vector](https://github.com/MrNex/NGen/wiki/Vector) is as such:
 
 
       typedef struct Vector
@@ -11,7 +11,7 @@ The definition of a vector is as such:
       }Vector;
 
 
-The definition of a Matrix is as such:
+The definition of a [Matrix](https://github.com/MrNex/NGen/wiki/Matrix) is as such:
 
 
       typedef struct Matrix
