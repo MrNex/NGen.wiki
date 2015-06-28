@@ -20,3 +20,10 @@ A few adventures I, MrNex, have taken with this software include:
 
 - I manipulated the perspective matrix to make things get BIGGER as they got further away, and it turns out [that was not such a good idea](https://github.com/MrNex/NGen/blob/master/Render/Camera.c)..
 
+#How to Install
+
+Installation can be done by following the [Installation Guide](https://github.com/MrNex/NGen/wiki/Installation). Currently supported platforms include Linux & Windows.
+
+#How to Use
+
+After installation, I suggest you check out the [Quick Start Guide](https://github.com/MrNex/NGen/wiki/Quick-Start-Guide) for a crash course in developing with the NGen. If you already have some experience, see the [API](https://github.com/MrNex/NGen/wiki/API) for more specific queries. If anything is unlisted or unclear I encourage you to contact me.
