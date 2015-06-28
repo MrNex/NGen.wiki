@@ -3,7 +3,8 @@ If there is *one single thing* any NGen Developer is going to need to know, it i
 
 ## The Structure
 The definition of a vector is as such:
-'''c
+
+'''
   ///
   //A Vector consists of an array of components,
   //And a dimension, or number of components.
@@ -13,8 +14,10 @@ The definition of a vector is as such:
 	  float* components;
   }Vector;
 '''
+
 The definition of a Matrix is as such:
-'''c
+
+'''
   typedef struct Matrix
   {
 	  int numRows;
