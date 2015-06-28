@@ -17,7 +17,7 @@ Also, the NGen is compiled using [gcc](https://gcc.gnu.org/) & [make](https://ww
 4. Create a subdirectory State inside of the Bin directory
 5. Type:
  
-      $ make
+        $ make
 
 6. You can now run the NGen's compiled simulation using ./NGen
 
