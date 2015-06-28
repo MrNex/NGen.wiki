@@ -1,5 +1,9 @@
-# Welcome to the NGen!
+# Welcome to the NGen Wiki!
+## Contents
+- [[What is NGen?]]
 
+
+# What is it?
 NGen is a next generation free & open source game engine licensed under the [QPL](http://opensource.org/licenses/QPL-1.0) written by [MrNex](https://github.com/MrNex). The NGen has both Windows & Linux support and a myriad of simple systems creating complex features giving massive flexibility to create any simulation you could imagine. The NGen is component based with an extremely flexible and adaptable design.
 
 # The Mission
