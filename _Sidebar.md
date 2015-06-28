@@ -3,3 +3,4 @@
 - [Installation](https://github.com/MrNex/NGen/wiki/Installation)
 - [Quick Start](https://github.com/MrNex/NGen/wiki/Quick-Start)
 - [API](https://github.com/MrNex/NGen/wiki/API)
+  - [Mathematics](https://github.com/MrNex/NGen/wiki/Mathematics)
