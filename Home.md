@@ -1,6 +1,6 @@
 # Welcome to the NGen Wiki!
 ## Contents
-- [[What is NGen?]]
+- [What is NGen?](https://github.com/MrNex/NGen/wiki/Home#What-is-it?)
 
 
 # What is it?
