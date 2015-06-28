@@ -1,24 +1,5 @@
 If there is *one single thing* any NGen Developer is going to need to know, it is how to interface with the mathematics library used in NGen. There are two main components of this library, [Vector](https://github.com/MrNex/NGen/wiki/Vector) and [Matrix](https://github.com/MrNex/NGen/wiki/Matrix). Both are used for a myriad of things, the applications of these structures are endless. And they both share a common layout.
 
-## The Structure
-The definition of a [Vector](https://github.com/MrNex/NGen/wiki/Vector) is as such:
+# Structures or Arrays
 
-
-      typedef struct Vector
-      {
-	      int dimension;
-	      float* components;
-      }Vector;
-
-
-The definition of a [Matrix](https://github.com/MrNex/NGen/wiki/Matrix) is as such:
-
-
-      typedef struct Matrix
-      {
-	      int numRows;
-	      int numColumns;
-	      float* components;
-      }Matrix;
-
-Both structures are very similar. They are both some array of numbers with a large number of useful functions you can execute on them. The difference is, a matrix requires a bit more metadata, as on an abstract level the matrix is divided into rows and columns, rather than being simply a collection of linearly independent values as the vector is.
+Every structure in the Mathematics component has two sets of functions. The first set, and the set I prefer developers use, is the Structure-Based functions. These take the Mathematics structures, [Vectors](https://github.com/MrNex/NGen/wiki/Vector) and [Matrices](https://github.com/MrNex/NGen/wiki/Matrix), as arguments, they provide error checking, and will print error messages in the case a mistake is made rather than carrying on with execution! The second set is the Array-Based functions. These take arrays of floats and a few extra arguments allowing for maximum flexibility of the Mathematics structures. These functions will *not* perform error checking, however they will be slightly faster and more memory efficient (Take my word-- it is not worth it). However, it does allow you to take arrays of floats and manipulate them as if they were vectors or matrices- and this comes in handy if you ever need to manipulate an array of floats in a certain way that is already defined under a [Vectors](https://github.com/MrNex/NGen/wiki/Vector) or [Matrix](https://github.com/MrNex/NGen/wiki/Matrix) operation.
