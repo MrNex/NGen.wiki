@@ -5,24 +5,21 @@ If there is *one single thing* any NGen Developer is going to need to know, it i
 The definition of a vector is as such:
 
 '''
-  ///
-  //A Vector consists of an array of components,
-  //And a dimension, or number of components.
-  typedef struct Vector
-  {
-	  int dimension;
-	  float* components;
-  }Vector;
+    typedef struct Vector
+    {
+	    int dimension;
+	    float* components;
+    }Vector;
 '''
 
 The definition of a Matrix is as such:
 
 '''
-  typedef struct Matrix
-  {
-	  int numRows;
-	  int numColumns;
+    typedef struct Matrix
+    {
+	    int numRows;
+	    int numColumns;
 
-	  float* components;
-  }Matrix;
+	    float* components;
+    }Matrix;
 '''
