@@ -1,7 +1,8 @@
 # Welcome to the NGen Wiki!
 ## Contents
-- [What is NGen?](https://github.com/MrNex/NGen/wiki/Home#What-is-it?)
-- [Why?](https://github.com/MrNex/NGen/wiki/Home#The-Mission
+- [What is NGen?](https://github.com/MrNex/NGen/wiki#what-is-it)
+- [Why?](https://github.com/MrNex/NGen/wiki#the-mission)
+- [Common Functions](https://github.com/MrNex/NGen/wiki#common-functions)
 
 
 # What is it?
