@@ -1,5 +1,5 @@
-# Welcome to the NGen Wiki!
-## Contents
+Welcome to the NGen Wiki!
+# Contents
 - [What is NGen?](https://github.com/MrNex/NGen/wiki#what-is-it)
 - [Why?](https://github.com/MrNex/NGen/wiki#the-mission)
 - [How can I install NGen?](https://github.com/MrNex/NGen/wiki#how-to-install)
