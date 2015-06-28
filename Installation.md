@@ -17,7 +17,7 @@ Also, the NGen is compiled using [gcc](https://gcc.gnu.org/) & [make](https://ww
 4. Create a subdirectory State inside of the Bin directory
 5. Type:
  
-      > make
+      $ make
 
 6. You can now run the NGen's compiled simulation using ./NGen
 
@@ -26,6 +26,8 @@ Also, the NGen is compiled using [gcc](https://gcc.gnu.org/) & [make](https://ww
 1. Clone the repository / download & unzip the zip file to the desired directory of installation
 2. Run the WinInstall.bat file
 3. Open a command prompt and run your make utility. If you are using MinGW:
+
         > mingw32-make
+
 4. You can now run the NGen's compiled simulation by running the NGen.exe
 
