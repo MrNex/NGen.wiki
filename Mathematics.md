@@ -4,22 +4,21 @@ If there is *one single thing* any NGen Developer is going to need to know, it i
 ## The Structure
 The definition of a vector is as such:
 
-'''
-    typedef struct Vector
-    {
-	    int dimension;
-	    float* components;
-    }Vector;
-'''
+
+      typedef struct Vector
+      {
+	      int dimension;
+	      float* components;
+      }Vector;
+
 
 The definition of a Matrix is as such:
 
-'''
-    typedef struct Matrix
-    {
-	    int numRows;
-	    int numColumns;
 
-	    float* components;
-    }Matrix;
-'''
+      typedef struct Matrix
+      {
+	      int numRows;
+	      int numColumns;
+	      float* components;
+      }Matrix;
+
