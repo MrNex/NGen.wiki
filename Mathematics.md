@@ -2,7 +2,7 @@ If there is *one single thing* any NGen Developer is going to need to know, it i
 
 # Structures or Arrays
 
-Every structure in the Mathematics component has two sets of functions. 
+Every structure in the Mathematics library has two sets of functions. 
 
 The first set, and the set I prefer developers use, is the Structure-Based functions. These take the Mathematics structures, [Vectors](https://github.com/MrNex/NGen/wiki/Vector) and [Matrices](https://github.com/MrNex/NGen/wiki/Matrix), as arguments, they provide error checking, and will print error messages in the case a mistake is made rather than carrying on with execution! 
 
