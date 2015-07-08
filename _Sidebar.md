@@ -6,3 +6,4 @@
   - [Mathematics](https://github.com/MrNex/NGen/wiki/Mathematics)
     - [Vector](https://github.com/MrNex/NGen/wiki/Vector)
     - [Matrix](https://github.com/MrNex/NGen/wiki/Matrix)
+- [Credits](https://github.com/MrNex/NGen/wiki/Credits)
